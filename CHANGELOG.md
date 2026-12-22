@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v1.8.1 (2026-12-22)
+
+### Bug Fixes
+
+- **deps**: Anyio and certifi to their CVE-fixed releases
+  ([`33b46df`](https://github.com/celine-eu/nudging-tool/commit/33b46df5b3c989d84192a8679b5e36701e2d2ad3))
+
+
 ## v1.8.0 (2026-11-06)
 
 ### Features
